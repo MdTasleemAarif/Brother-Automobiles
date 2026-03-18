@@ -1,0 +1,54 @@
+{
+  "business": {
+    "name": "Brothers Automobiles",
+    "tagline": "Multi Brand Car Service Center",
+    "email": "brothersautomobilesvsp@gmail.com",
+    "primaryPhone": "9666650584",
+    "whatsAppPhone": "9666650584",
+    "alternatePhones": ["9666572795", "9652414182", "9840581329"],
+    "city": "Visakhapatnam",
+    "region": "Andhra Pradesh",
+    "siteUrl": "https://www.brothersautomobiles.in"
+  },
+  "branches": [
+    {
+      "name": "Autonagar Branch",
+      "address": "#92/A1, D Block, Autonagar, Beside Wallmart, Srinagar Junction, Visakhapatnam - 530012",
+      "phone": "9666650584",
+      "postalCode": "530012"
+    },
+    {
+      "name": "Gajuwaka Branch",
+      "address": "#6-60-9/1, Chinagantyada, Opp. R.K. Hospital, Gajuwaka, Visakhapatnam - 530026",
+      "phone": "9666572795",
+      "postalCode": "530026"
+    },
+    {
+      "name": "Dwaraka Nagar Spare Parts Desk",
+      "address": "D.No.47-10-3/3, G4, Diamond Park, Dwaraka Nagar, Visakhapatnam",
+      "phone": "9840581329"
+    }
+  ],
+  "services": [
+    "General Car Service",
+    "Mechanical Repairs",
+    "Accident Repairs",
+    "Denting & Painting",
+    "Body Repair",
+    "Insurance Claim Assistance",
+    "Cashless Claim Support",
+    "Breakdown Recovery",
+    "Original Spare Parts",
+    "Multi-brand Diagnostics"
+  ],
+  "seoKeywords": [
+    "car service in Visakhapatnam",
+    "multi brand car service center in Visakhapatnam",
+    "accident repair in Visakhapatnam",
+    "car painting in Visakhapatnam",
+    "body shop in Visakhapatnam",
+    "insurance claim car repair Visakhapatnam",
+    "car garage in Visakhapatnam",
+    "original spare parts Visakhapatnam"
+  ]
+}
